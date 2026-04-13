@@ -30,8 +30,8 @@ pip install -r requirements.txt
 python ml/train.py --synthetic
 
 # Using CICIDS2017 dataset (best accuracy):
-# 1. Download CSVs from https://www.unb.ca/cic/datasets/ids-2017.html
-# 2. Place all CSV files in the data/ folder
+# 1. Download the datasets and trained models from the GitHub Releases page
+# 2. Place the extracted CSV files in the data/ folder and .pkl files in ml/models/
 # 3. Run:
 python ml/train.py
 ```
